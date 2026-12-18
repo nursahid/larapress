@@ -1,0 +1,18 @@
+{
+    "slug": "shortcodes-pack",
+    "name": "Shortcodes Pack (WordPress-Style)",
+    "description": "Mengaktifkan shortcode [callout], [youtube], [gallery], dan [code] di dalam isi artikel blog.",
+    "version": "1.0.0",
+    "author": "LaraPress Core",
+    "author_url": "https://larapress.test",
+    "entry_class": "App\\Plugins\\ShortcodesPack\\Plugin",
+    "icon": "fa-solid fa-code",
+    "is_core": false,
+    "requires_php": "8.3",
+    "requires_larapress": "1.0",
+    "hooks": ["filter_post_content"],
+    "shortcodes": ["callout", "youtube", "gallery", "code"],
+    "default_options": {
+        "highlight_theme": "github-dark"
+    }
+}

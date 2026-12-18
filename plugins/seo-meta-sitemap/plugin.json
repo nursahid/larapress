@@ -1,0 +1,19 @@
+{
+    "slug": "seo-meta-sitemap",
+    "name": "SEO Meta & Sitemap XML",
+    "description": "Menyuntikkan OpenGraph, Twitter Card, Schema.org BlogPosting JSON-LD pada hook head_meta serta menyediakan endpoint /sitemap.xml dan /robots.txt otomatis.",
+    "version": "1.0.0",
+    "author": "LaraPress Core",
+    "author_url": "https://larapress.test",
+    "entry_class": "App\\Plugins\\SeoMetaSitemap\\Plugin",
+    "icon": "fa-solid fa-magnifying-glass-chart",
+    "is_core": true,
+    "requires_php": "8.3",
+    "requires_larapress": "1.0",
+    "hooks": ["head_meta", "routes"],
+    "shortcodes": [],
+    "default_options": {
+        "enable_schema_article": "1",
+        "enable_sitemap": "1"
+    }
+}

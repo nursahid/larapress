@@ -1,0 +1,11 @@
+{
+    "slug": "midnight-ink",
+    "name": "Midnight Ink",
+    "description": "Tema gelap berkarakter developer & tech reader (#0B1120) dengan aksen emerald (#10B981), kontras tinggi tanpa silau, dan blok kode bergaya dark IDE.",
+    "version": "1.0.0",
+    "author": "LaraPress Core",
+    "mode": "dark",
+    "accent": "#10B981",
+    "preview_bg": "#0B1120",
+    "preview_fg": "#F1F5F9"
+}

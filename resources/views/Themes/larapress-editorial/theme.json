@@ -1,0 +1,11 @@
+{
+    "slug": "larapress-editorial",
+    "name": "LaraPress Editorial",
+    "description": "Tema majalah editorial modern berlatar putih kertas (#FAFAFA), Hero Bento Featured Story, tipografi nyaman 68ch, dan sidebar artikel populer.",
+    "version": "1.0.0",
+    "author": "LaraPress Core",
+    "mode": "light",
+    "accent": "#2563eb",
+    "preview_bg": "#FAFAFA",
+    "preview_fg": "#0F172A"
+}

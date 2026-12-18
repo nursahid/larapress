@@ -1,0 +1,19 @@
+{
+    "slug": "reading-progress-toc",
+    "name": "Reading Progress & Auto TOC",
+    "description": "Menampilkan indikator progres baca di atas layar serta Daftar Isi otomatis dari heading H2/H3 melalui hook filter_post_content.",
+    "version": "1.0.0",
+    "author": "LaraPress Core",
+    "author_url": "https://larapress.test",
+    "entry_class": "App\\Plugins\\ReadingProgressToc\\Plugin",
+    "icon": "fa-solid fa-list-ol",
+    "is_core": false,
+    "requires_php": "8.3",
+    "requires_larapress": "1.0",
+    "hooks": ["filter_post_content", "footer_scripts"],
+    "shortcodes": [],
+    "default_options": {
+        "min_headings": "2",
+        "bar_color": "#2563eb"
+    }
+}

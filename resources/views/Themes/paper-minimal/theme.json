@@ -1,0 +1,11 @@
+{
+    "slug": "paper-minimal",
+    "name": "Paper Minimal",
+    "description": "Tema esai dan jurnal minimalis satu kolom bebas distraksi tanpa sidebar padat, navigasi tipis, dan tipografi serif elegan.",
+    "version": "1.0.0",
+    "author": "LaraPress Core",
+    "mode": "light",
+    "accent": "#0f172a",
+    "preview_bg": "#FFFFFF",
+    "preview_fg": "#1E293B"
+}

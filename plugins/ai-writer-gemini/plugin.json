@@ -1,0 +1,19 @@
+{
+    "slug": "ai-writer-gemini",
+    "name": "AI Blog Writer (Gemini)",
+    "description": "Ekstensi penulis draf artikel, ringkasan, dan metadata SEO berbasis Google Gemini AI (adaptasi AiBlogService).",
+    "version": "1.0.0",
+    "author": "LaraPress Core",
+    "author_url": "https://larapress.test",
+    "entry_class": "App\\Plugins\\AiWriterGemini\\Plugin",
+    "icon": "fa-solid fa-wand-magic-sparkles",
+    "is_core": false,
+    "requires_php": "8.3",
+    "requires_larapress": "1.0",
+    "hooks": ["admin_blog_editor_toolbar", "admin_routes"],
+    "shortcodes": [],
+    "default_options": {
+        "model": "gemini-2.5-flash",
+        "default_tone": "informatif-profesional"
+    }
+}
