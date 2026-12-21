@@ -136,7 +136,6 @@ larapress/
 │   ├── migrations/                 # 9 migrasi skema proyek_larapress
 │   └── seeders/                    # 7 seeder data awal
 ├── docs/
-│   ├── PERENCANAAN-LARAPRESS-BLOG-CMS.md
 │   ├── changes/                    # Riwayat dokumentasi perubahan HTML
 │   └── screenshots/                # Galeri screenshot aplikasi
 ├── plugins/                        # Direktori plugin modular ala WordPress
